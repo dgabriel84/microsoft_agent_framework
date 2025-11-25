@@ -54,32 +54,56 @@ internal sealed class Program
             agentDefinition: DefineResearchAgent(configuration),
             agentDescription: "Planner agent for DeepResearch workflow");
 
+<<<<<<< HEAD
+        await agentClient.CreateAgentAsync(
+=======
         await aiProjectClient.CreateAgentAsync(
+>>>>>>> upstream/main
             agentName: "PlannerAgent",
             agentDefinition: DefinePlannerAgent(configuration),
             agentDescription: "Planner agent for DeepResearch workflow");
 
+<<<<<<< HEAD
+        await agentClient.CreateAgentAsync(
+=======
         await aiProjectClient.CreateAgentAsync(
+>>>>>>> upstream/main
             agentName: "ManagerAgent",
             agentDefinition: DefineManagerAgent(configuration),
             agentDescription: "Manager agent for DeepResearch workflow");
 
+<<<<<<< HEAD
+        await agentClient.CreateAgentAsync(
+=======
         await aiProjectClient.CreateAgentAsync(
+>>>>>>> upstream/main
             agentName: "SummaryAgent",
             agentDefinition: DefineSummaryAgent(configuration),
             agentDescription: "Summary agent for DeepResearch workflow");
 
+<<<<<<< HEAD
+        await agentClient.CreateAgentAsync(
+=======
         await aiProjectClient.CreateAgentAsync(
+>>>>>>> upstream/main
             agentName: "KnowledgeAgent",
             agentDefinition: DefineKnowledgeAgent(configuration),
             agentDescription: "Research agent for DeepResearch workflow");
 
+<<<<<<< HEAD
+        await agentClient.CreateAgentAsync(
+=======
         await aiProjectClient.CreateAgentAsync(
+>>>>>>> upstream/main
             agentName: "CoderAgent",
             agentDefinition: DefineCoderAgent(configuration),
             agentDescription: "Coder agent for DeepResearch workflow");
 
+<<<<<<< HEAD
+        await agentClient.CreateAgentAsync(
+=======
         await aiProjectClient.CreateAgentAsync(
+>>>>>>> upstream/main
             agentName: "WeatherAgent",
             agentDefinition: DefineWeatherAgent(configuration),
             agentDescription: "Weather agent for DeepResearch workflow");
@@ -272,10 +296,17 @@ internal sealed class Program
             Tools =
             {
                 AgentTool.CreateOpenApiTool(
+<<<<<<< HEAD
+                    new OpenApiFunctionDefinition(
+                        "weather-forecast",
+                        BinaryData.FromString(File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "wttr.json"))),
+                        new OpenApiAnonymousAuthDetails()))
+=======
                     new OpenAPIFunctionDefinition(
                         "weather-forecast",
                         BinaryData.FromString(File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "wttr.json"))),
                         new OpenAPIAnonymousAuthenticationDetails()))
+>>>>>>> upstream/main
             }
         };
 }
